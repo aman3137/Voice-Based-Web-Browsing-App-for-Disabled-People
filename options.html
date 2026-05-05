@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Voice Navigator Setup</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 40px; max-width: 600px; margin: auto; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px;}
+    .success { color: green; display: none; margin-top: 20px;}
+    .error { color: red; display: none; margin-top: 20px;}
+  </style>
+</head>
+<body>
+  <h1>Microphone Setup</h1>
+  <p>To use voice commands, this extension needs permission to access your microphone.</p>
+  <button id="request-btn">Grant Microphone Permission</button>
+  <p id="success-msg" class="success">Permission granted! You can close this tab and start using the extension.</p>
+  <p id="error-msg" class="error">Permission denied. Please allow microphone access to use the extension.</p>
+
+  <script src="options.js"></script>
+</body>
+</html>

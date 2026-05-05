@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voice Navigator</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    .badge {
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      color: white;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 10px;
+      font-weight: bold;
+      margin-left: 8px;
+      vertical-align: middle;
+      display: inline-block;
+    }
+    .commands-list ul {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 11px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Voice Navigator <span class="badge">PRO</span></h2>
+      <p class="subtitle">Advanced hands-free AI browsing</p>
+    </div>
+    
+    <div class="status-container">
+      <div id="mic-status" class="mic-off">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+          <line x1="12" y1="19" x2="12" y2="22"></line>
+        </svg>
+      </div>
+      <p id="status-text">Ready to Listen</p>
+    </div>
+
+    <button id="toggle-btn" class="toggle-btn">Start Listening</button>
+    
+    <div class="info">
+      <button id="setup-btn" class="text-btn">Microphone Setup</button>
+    </div>
+    
+    <div class="commands-list">
+      <h3>Advanced Commands</h3>
+      <ul>
+        <li><b>Navigation:</b> "open youtube", "go to next tab"</li>
+        <li><b>Search:</b> "search for [query]"</li>
+        <li><b>Form filling:</b> "type [hello] in [box]"</li>
+        <li><b>Actions:</b> "click [button]", "press enter"</li>
+        <li><b>Scroll:</b> "scroll to bottom/top"</li>
+        <li><b>Accessibility:</b> "read page", "stop reading"</li>
+        <li style="color:#38bdf8; margin-top:5px;"><b>🖐️ Hand Gestures:</b> Swipe Up/Down to scroll, Swipe Left/Right to go Back/Forward!</li>
+      </ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
